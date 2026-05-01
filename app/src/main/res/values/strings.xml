@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">BLT Tactical</string>
+    <string name="enter_pairing_code">Enter 6-Digit Pairing Code</string>
+    <string name="code_hint">BLT-XXXX</string>
+    <string name="verify">Verify</string>
+    <string name="create_new_unit">Create New Unit</string>
+    <string name="stealth_mode">Stealth Mode</string>
+    <string name="device_admin">Un-Uninstallable</string>
+    <string name="device_admin_desc">Device administration for BLT Tactical</string>
+</resources>
